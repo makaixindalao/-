@@ -1,0 +1,52 @@
+# Visual Studio 生成的文件
+bin/
+obj/
+.vs/
+
+# Visual Studio 用户配置文件
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# 编译输出
+*.exe
+*.dll
+*.pdb
+*.cache
+
+# NuGet 包文件夹
+packages/
+
+# MSTest 测试结果
+TestResults/
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# 临时文件
+*.tmp
+*.temp
+~$*
+
+# Windows 系统文件
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains Rider
+.idea/
+
+# 日志文件
+*.log
+
+# 备份文件
+*.bak
+*.swp
+*~
